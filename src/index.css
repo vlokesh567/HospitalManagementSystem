@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Material Design 3 Primary ── */
+  --color-primary-50: #e8f0fe;
+  --color-primary-100: #c2d9fc;
+  --color-primary-200: #9ec0fa;
+  --color-primary-300: #7aa7f7;
+  --color-primary-400: #5c93f5;
+  --color-primary-500: #1a73e8;
+  --color-primary-600: #185abc;
+  --color-primary-700: #1557b0;
+  --color-primary-800: #0d47a1;
+  --color-primary-900: #0a3d8f;
+
+  /* ── Material Design 3 Secondary ── */
+  --color-secondary-50: #e8f5e9;
+  --color-secondary-500: #34a853;
+  --color-secondary-600: #2e8b47;
+  --color-secondary-700: #1b7a36;
+
+  /* ── Material Design 3 Tertiary ── */
+  --color-tertiary-50: #f3e5f5;
+  --color-tertiary-500: #9c27b0;
+  --color-tertiary-600: #8e24aa;
+
+  /* ── Semantic Colors (MD3 Error) ── */
+  --color-success-50: #e6f4ea;
+  --color-success-100: #c8e6c9;
+  --color-success-500: #1e8e3e;
+  --color-success-600: #137333;
+  --color-success-700: #0d652d;
+
+  --color-warning-50: #fef7e0;
+  --color-warning-100: #fff3cd;
+  --color-warning-500: #f9ab00;
+  --color-warning-600: #e37400;
+  --color-warning-700: #c26200;
+
+  --color-danger-50: #fce8e6;
+  --color-danger-100: #f8d7da;
+  --color-danger-500: #d93025;
+  --color-danger-600: #c5221f;
+  --color-danger-700: #a50e0e;
+
+  --font-sans: 'Inter', 'Google Sans', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* ── MD3 Surface Tokens ── */
+  --md-primary: #1a73e8;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #d3e3fd;
+  --md-on-primary-container: #062e6f;
+
+  --md-secondary: #34a853;
+  --md-on-secondary: #ffffff;
+  --md-secondary-container: #d3e8d7;
+
+  --md-surface: #f8fafb;
+  --md-surface-dim: #d9dce0;
+  --md-surface-bright: #f8fafb;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #f1f4f6;
+  --md-surface-container: #eceef1;
+  --md-surface-container-high: #e6e8eb;
+  --md-surface-container-highest: #dfe2e5;
+
+  --md-on-surface: #1a1c1e;
+  --md-on-surface-variant: #44474e;
+  --md-outline: #74777f;
+  --md-outline-variant: #c4c6cf;
+
+  --md-error: #d93025;
+  --md-on-error: #ffffff;
+
+  --md-shadow: 0 1px 2px 0 rgba(0,0,0,0.05), 0 1px 3px 0 rgba(0,0,0,0.1);
+  --md-shadow-1: 0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px -1px rgba(0,0,0,0.1);
+  --md-shadow-2: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+  --md-shadow-3: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+  --md-shadow-4: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+
+  /* ── Legacy CSS Variables ── */
+  --bg-primary: #f8fafb;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f4f6;
+  --text-primary: #1a1c1e;
+  --text-secondary: #44474e;
+  --text-muted: #74777f;
+  --border-color: #e2e5ea;
+  --shadow-sm: var(--md-shadow);
+  --shadow-md: var(--md-shadow-1);
+  --shadow-lg: var(--md-shadow-2);
+
+  /* ── MD3 Shape Scale ── */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
+
+.dark {
+  --md-surface: #111318;
+  --md-surface-dim: #111318;
+  --md-surface-container-lowest: #0c0e12;
+  --md-surface-container-low: #1d1f24;
+  --md-surface-container: #22242a;
+  --md-surface-container-high: #2c2f35;
+  --md-surface-container-highest: #373a40;
+  --md-on-surface: #e1e3e8;
+  --md-on-surface-variant: #c4c6cf;
+  --md-outline: #8e9099;
+  --md-outline-variant: #44474e;
+
+  --bg-primary: #111318;
+  --bg-secondary: #1d1f24;
+  --bg-tertiary: #22242a;
+  --text-primary: #e1e3e8;
+  --text-secondary: #c4c6cf;
+  --text-muted: #8e9099;
+  --border-color: #2c2f35;
+  --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.3), 0 1px 3px 0 rgba(0,0,0,0.15);
+  --shadow-md: 0 1px 3px 0 rgba(0,0,0,0.4), 0 1px 2px -1px rgba(0,0,0,0.3);
+  --shadow-lg: 0 4px 6px -1px rgba(0,0,0,0.4), 0 2px 4px -2px rgba(0,0,0,0.3);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s cubic-bezier(0.2, 0, 0, 1), color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── MD3 Custom Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--md-outline-variant);
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--md-on-surface-variant);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--md-outline);
+}
+
+/* ── MD3 Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalIn {
+  from { transform: scale(0.95) translateY(8px); opacity: 0; }
+  to { transform: scale(1) translateY(0); opacity: 1; }
+}
+@keyframes toastSlideIn {
+  from { transform: translateX(120%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes slideInFromBottom {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-in {
+  animation-duration: 250ms;
+  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  animation-fill-mode: both;
+}
+.fade-in { animation-name: fadeIn; }
+.slide-in-from-right { animation-name: toastSlideIn; }
+.zoom-in-95 { animation-name: modalIn; }
+.slide-in-from-bottom { animation-name: slideInFromBottom; }
+.duration-200 { animation-duration: 200ms; }
+.duration-300 { animation-duration: 300ms; }
+
+/* ── MD3 Surface Elevation ── */
+.md-elevation-0 { box-shadow: none; }
+.md-elevation-1 { box-shadow: var(--md-shadow); }
+.md-elevation-2 { box-shadow: var(--md-shadow-1); }
+.md-elevation-3 { box-shadow: var(--md-shadow-2); }
+.md-elevation-4 { box-shadow: var(--md-shadow-3); }
+
+/* ── MD3 Typography Scale ── */
+.md-display-large { font-size: 57px; line-height: 64px; font-weight: 400; letter-spacing: -0.25px; }
+.md-display-medium { font-size: 45px; line-height: 52px; font-weight: 400; }
+.md-headline-large { font-size: 32px; line-height: 40px; font-weight: 400; }
+.md-headline-medium { font-size: 28px; line-height: 36px; font-weight: 400; }
+.md-headline-small { font-size: 24px; line-height: 32px; font-weight: 500; }
+.md-title-large { font-size: 22px; line-height: 28px; font-weight: 500; }
+.md-title-medium { font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: 0.15px; }
+.md-title-small { font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0.1px; }
+.md-body-large { font-size: 16px; line-height: 24px; font-weight: 400; letter-spacing: 0.5px; }
+.md-body-medium { font-size: 14px; line-height: 20px; font-weight: 400; letter-spacing: 0.25px; }
+.md-body-small { font-size: 12px; line-height: 16px; font-weight: 400; letter-spacing: 0.4px; }
+.md-label-large { font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: 0.1px; }
+.md-label-medium { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.5px; }
+.md-label-small { font-size: 11px; line-height: 16px; font-weight: 500; letter-spacing: 0.5px; }
